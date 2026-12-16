@@ -40,8 +40,13 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "discord-token-login@local",
-      "strict_min_version": "109.0"
+      "id": "{548af64a-8ef2-44a1-9605-6f5eeaaea0ed}",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
     }
   }
 }
